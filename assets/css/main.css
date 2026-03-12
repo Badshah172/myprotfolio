@@ -48,14 +48,14 @@ Table of contents
   --tc-ds-3: 64px;
   --tc-body-line-height: 1.5;
   --tc-heading-line-height: 1.2;
-  --tc-theme-primary-1: #0d9488;
+  --tc-theme-primary-1: #6366f1;
   --tc-theme-primary-2: #6395f1;
   --tc-theme-primary-3: #f59e0b;
   --tc-theme-secondary-1: #f1f2f3;
   --tc-theme-secondary-3: #b2a4ab;
-  --tc-theme-dark-primary-1: #0d9488;
-  --tc-theme-dark-primary-2: #14b8a6;
-  --tc-theme-dark-primary-3: #f59e0b;
+  --tc-theme-dark-primary-1: #6366f1;
+  --tc-theme-dark-primary-2: #818cf8;
+  --tc-theme-dark-primary-3: #fbbf24;
   --tc-theme-dark-secondary-1: #21212d;
   --tc-theme-dark-secondary-2: #f778ba;
   --tc-theme-dark-secondary-3: #40363b;
@@ -92,7 +92,7 @@ Table of contents
   --tc-system-dark-danger: #fca5a7;
   --tc-system-dark-muted: #9ca3af;
   --tc-bg-1: #edeaf8;
-  --tc-bg-2: #0d9488;
+  --tc-bg-2: #6366f1;
   --tc-bg-3: #ffffff;
   --tc-bg-4: #fbf8f9;
   --tc-bg-5: #e8e8e8;
